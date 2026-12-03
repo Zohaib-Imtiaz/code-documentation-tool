@@ -105,3 +105,8 @@ Language catalog and persistence tests run under `npm test`; `tests/e2e/localiza
 Delivery verification: 266 deterministic tests passed, along with formatting, architecture/function documentation, Oxlint, all typechecks, React Compiler, production build and JavaScript bundle budgets. Vite is patched to 7.3.7; npm audit reported zero vulnerabilities. Playwright discovered 224 Chromium regressions and one continuous walkthrough. Browser execution could not start in the delivery environment because the Chromium download returned an invalid archive and no installed browser was available; the visible-browser and regression commands above still need to run on your machine.
 
 See [Architecture](docs/ARCHITECTURE.md) and the [Rust/Tauri desktop implementation plan](docs/DESKTOP-IMPLEMENTATION-PLAN.md). No Rust host, WebAssembly module or installed filesystem helper is included in this web release. Third-party attribution remains in `licenses/`.
+
+## License
+
+This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) and [NOTICE](NOTICE) files for details.
+
