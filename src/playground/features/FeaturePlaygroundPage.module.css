@@ -1,0 +1,67 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: min(1440px, 100%);
+  margin: 0 auto;
+  padding: 24px;
+}
+.controls {
+  display: grid;
+  grid-template-columns: minmax(240px, 1fr) minmax(240px, 1fr) auto;
+  gap: 16px;
+  align-items: start;
+}
+.controls > button {
+  margin-top: 23px;
+}
+.summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 11px;
+}
+.summary > span:last-child {
+  overflow-wrap: anywhere;
+  color: var(--dv-muted);
+}
+.preview {
+  display: flex;
+  flex-direction: column;
+  min-height: 260px;
+  overflow: visible;
+}
+.preview > button {
+  align-self: flex-start;
+  margin: 20px;
+}
+.preview[data-feature-preview="Node Details"] {
+  height: min(75dvh, 760px);
+}
+.preview[data-feature-preview="Worktree"] {
+  min-height: 480px;
+}
+.tree {
+  height: 480px;
+  min-height: 0;
+  overflow: auto;
+  outline-offset: -2px;
+}
+.confirm {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+@media (max-width: 700px) {
+  .main {
+    padding: 16px;
+  }
+  .controls {
+    grid-template-columns: 1fr;
+  }
+  .controls > button {
+    margin: 0;
+    justify-self: start;
+  }
+}

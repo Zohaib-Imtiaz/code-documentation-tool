@@ -1,0 +1,12 @@
+/* Direction belongs to semantic HTML. Logical spacing keeps shared layouts usable in either direction. */
+html[lang="ur"] {
+  font-family: "Noto Sans Arabic", "Noto Nastaliq Urdu", "Segoe UI", sans-serif;
+}
+html[dir="rtl"] input[type="email"],
+html[dir="rtl"] input[type="url"],
+html[dir="rtl"] pre,
+html[dir="rtl"] code {
+  direction: ltr;
+  text-align: start;
+  unicode-bidi: isolate;
+}

@@ -1,0 +1,56 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  width: fit-content;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 3px 9px;
+  font-size: 11px;
+  line-height: 1.2;
+  font-family: var(--dv-font-mono, monospace);
+}
+.compact {
+  padding: 2px 7px;
+  font-size: 10px;
+}
+.truncate {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.neutral {
+  background: var(--dv-control-bg, #334155);
+  color: var(--dv-text, #f8fafc);
+  border-color: var(--dv-border, #475569);
+}
+.primary {
+  background: var(--dv-badge-primary-bg);
+  color: var(--dv-button-on-solid);
+}
+.success {
+  background: var(--dv-badge-success-bg);
+  color: var(--dv-badge-dark-text);
+}
+.warning {
+  background: var(--dv-badge-warning-bg);
+  color: var(--dv-badge-dark-text);
+}
+.danger {
+  background: var(--dv-badge-danger-bg);
+  color: var(--dv-button-on-solid);
+}
+.muted {
+  background: transparent;
+  color: var(--dv-muted, #94a3b8);
+  border-color: var(--dv-border, #475569);
+}
+.custom {
+  background: var(--dv-badge-color);
+  color: var(--dv-badge-text);
+  border-color: color-mix(in srgb, var(--dv-badge-color) 78%, #000);
+}

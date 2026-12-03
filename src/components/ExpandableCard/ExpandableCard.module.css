@@ -1,0 +1,52 @@
+.card {
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+.card:hover {
+  border-color: color-mix(in srgb, var(--dv-primary) 55%, var(--dv-border));
+}
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+}
+.disclosure {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+}
+.disclosure:focus-visible,
+.actions :focus-visible {
+  outline-offset: -2px;
+}
+.summary {
+  margin-inline-start: auto;
+  color: var(--dv-muted, #94a3b8);
+  font-size: inherit;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.details {
+  padding: 0;
+  border-top: 1px solid var(--dv-border, #475569);
+}
+.subtle {
+  background: var(--dv-surface-subtle);
+}
+.stackedTitle {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+.reveal {
+  overflow: clip;
+  min-height: 0;
+}
+.reveal[hidden] {
+  display: none;
+}

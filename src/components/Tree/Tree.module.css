@@ -1,0 +1,17 @@
+.tree {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 120px;
+  max-height: 320px;
+  overflow: auto;
+  padding: 6px;
+  border: 1px solid var(--dv-border, #475569);
+  border-radius: 8px;
+  background: var(--dv-surface-subtle, #0f172a);
+  outline: none;
+}
+.tree:focus-visible {
+  outline: 2px solid var(--dv-focus, #93c5fd);
+  outline-offset: 2px;
+}

@@ -1,0 +1,12 @@
+.root {
+  display: grid;
+  flex: 0 0 auto;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 8px;
+  padding: 8px 16px;
+}
+.root > p {
+  color: var(--dv-muted);
+  margin: 0;
+  font-size: 12px;
+}

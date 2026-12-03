@@ -1,0 +1,77 @@
+:root,
+:root[data-theme="dark"] {
+  /* ═════════════════════════════════════ Global variables Starts here ══════════════════════════════════════════════════ */
+  --bg: #0f172a;
+  --panel: #1e293b;
+  --border: #334155;
+  --text: #f8fafc;
+  --text-strong: #ffffff;
+  --muted: #94a3b8;
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --danger: #ef4444;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --card-bg: #0f172a;
+  --input-bg: #1e293b;
+  --hover-bg: #334155;
+  --surface-raised: #334155;
+  --control-hover: #475569;
+  --primary-text: #bfdbfe;
+  --focus: #93c5fd;
+  --field-error: #fca5a5;
+  --overlay-backdrop: rgb(2 6 23 / 70%);
+  --selection-chip-bg: rgb(59 130 246 / 18%);
+  --selection-chip-border: #64748b;
+  --selection-option-selected-bg: #1e3a5f;
+  --selection-option-selected-hover: #244a78;
+  --selection-option-selected-border: #60a5fa;
+  --selection-check-bg: #2563eb;
+  --selection-check-border: #93c5fd;
+  --selection-check-text: #ffffff;
+  --tree-selected-text: #ffffff;
+  --tree-meta-bg: #334155;
+  --activity-log-bg: #020617;
+  --activity-log-border: #334155;
+  --activity-log-text: #cbd5e1;
+  --activity-log-accent: #60a5fa;
+  --activity-log-user: #fbbf24;
+  --activity-log-separator: #94a3b8;
+  --activity-log-muted: #94a3b8;
+  color-scheme: dark;
+  /* ═════════════════════════════════════ Global variables Ends here ══════════════════════════════════════════════════ */
+
+  /* ═════════════════════════════════════ Component and icon variables Starts here ═══════════════════════════════════ */
+  --comparison-added: #86efac;
+  --comparison-removed: #fca5a5;
+  --comparison-moved: #fcd34d;
+  --comparison-documentation: #c4b5fd;
+  --comparison-layer: #67e8f9;
+  --comparison-tags: #f9a8d4;
+  --comparison-type: #fdba74;
+  --button-danger-bg: #b91c1c;
+  --button-danger-hover: #991b1b;
+  --button-success-bg: #15803d;
+  --button-success-hover: #166534;
+  --button-warning-bg: #f59e0b;
+  --button-warning-hover: #fbbf24;
+  --button-warning-text: #0f172a;
+  --button-on-solid: #ffffff;
+  --badge-primary-bg: #1d4ed8;
+  --badge-success-bg: #22c55e;
+  --badge-warning-bg: #f59e0b;
+  --badge-danger-bg: #b91c1c;
+  --badge-dark-text: #0f172a;
+  --icon-folder: #fbbf24;
+  --icon-ts: #60a5fa;
+  --icon-js: #facc15;
+  --icon-react: #67e8f9;
+  --icon-html: #fb923c;
+  --icon-css: #c4b5fd;
+  --icon-py: #60a5fa;
+  --icon-code: #93c5fd;
+  --icon-config: #c4b5fd;
+  --icon-image: #86efac;
+  --icon-document: #93c5fd;
+  /* ═════════════════════════════════════ Component and icon variables Ends here ═════════════════════════════════════ */
+}

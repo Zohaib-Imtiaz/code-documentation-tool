@@ -1,0 +1,57 @@
+@import "./global-variables.css";
+@import "animations/motion-preferences.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  min-height: 0;
+}
+html {
+  background: var(--dv-bg);
+}
+body {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  overflow: hidden;
+  background: var(--dv-bg);
+  color: var(--dv-text);
+  font: 13px/1.45 var(--font-sans);
+}
+#root {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+button,
+a,
+input,
+textarea,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--dv-focus);
+  outline-offset: 2px;
+}
+::selection {
+  background: color-mix(in srgb, var(--dv-primary) 35%, transparent);
+}

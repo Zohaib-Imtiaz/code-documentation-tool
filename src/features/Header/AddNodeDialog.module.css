@@ -1,0 +1,28 @@
+.dialogBody {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 18px 16px;
+}
+.formGrid > * {
+  min-width: 0;
+}
+.span2 {
+  grid-column: 1 / -1;
+}
+.dialogActions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+@media (max-width: 640px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}

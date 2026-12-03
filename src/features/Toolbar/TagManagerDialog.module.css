@@ -1,0 +1,167 @@
+.dialogBody {
+  display: flex;
+  min-height: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+}
+
+.body {
+  display: flex;
+  min-height: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  min-width: 0;
+  gap: 14px;
+  min-height: 0;
+  flex: 1 1 0;
+}
+
+.column {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  flex-direction: column;
+  gap: 10px;
+  overflow: hidden;
+}
+
+.columnHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.columnHeader h3 {
+  margin: 0;
+  color: var(--dv-text);
+  font-size: 13px;
+}
+.columnHeader p {
+  margin: 4px 0 0;
+  color: var(--dv-muted);
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.list {
+  display: grid;
+  min-height: 0;
+  max-height: none;
+  flex: 1 1 0;
+  align-content: start;
+  gap: 8px;
+  overflow: auto;
+  padding: 2px;
+  scrollbar-gutter: stable;
+}
+
+.ruleCard {
+  flex: none;
+}
+
+.cardTitle {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.swatch {
+  width: 10px;
+  height: 10px;
+  flex: 0 0 10px;
+  border: 1px solid color-mix(in srgb, var(--dv-text) 22%, transparent);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px color-mix(in srgb, currentColor 5%, transparent);
+}
+
+.ruleActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px 4px 0;
+}
+.ruleFields {
+  display: grid;
+  gap: 8px;
+  padding: 10px 12px;
+}
+
+.addRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content auto;
+  align-items: end;
+  gap: 8px;
+  flex: 0 0 auto;
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--dv-border);
+}
+
+.addColor {
+  min-width: 0;
+}
+
+.addButton {
+  align-self: end;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+@media (max-width: 780px) {
+  .columns {
+    grid-template-columns: 1fr;
+    overflow-y: auto;
+  }
+  .column {
+    height: auto;
+    min-height: 340px;
+  }
+  .list {
+    min-height: 180px;
+  }
+}
+
+@media (max-width: 520px) {
+  .addRow {
+    grid-template-columns: minmax(0, 1fr) max-content;
+  }
+  .addButton {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+  .footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+  }
+  .footer > * {
+    width: 100%;
+  }
+}
+
+.confirmationBody {
+  display: grid;
+  gap: 16px;
+}
+.confirmationBody p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--dv-muted);
+}

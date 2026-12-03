@@ -1,0 +1,271 @@
+.popup[data-popover-surface] {
+  width: 100%;
+  min-width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+.trigger {
+  width: 100%;
+  justify-content: space-between;
+  text-align: start;
+  font-weight: 500;
+}
+.trigger.width-content,
+.multiTrigger.width-content {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+.trigger > span:first-child {
+  min-width: 0;
+  flex: 1 1 auto;
+  text-align: start;
+}
+.singleValue {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.multiTrigger {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 32px;
+  padding: 2px 4px 2px 7px;
+  border: 1px solid var(--dv-border, #475569);
+  border-radius: var(--dv-radius-control, 6px);
+  background: var(--dv-control-bg, #334155);
+  color: var(--dv-control-fg, #f8fafc);
+  cursor: pointer;
+}
+.multiTrigger.compact {
+  min-height: 26px;
+  padding-block: 0;
+  font-size: 11px;
+}
+.multiTrigger.comfortable {
+  min-height: 40px;
+  padding-block: 6px;
+  font-size: 13px;
+}
+.multiTrigger:hover {
+  background: var(--dv-control-hover, #475569);
+}
+.multiTrigger:has(.multiToggle:focus-visible) {
+  outline: 2px solid var(--dv-focus, #93c5fd);
+  outline-offset: 2px;
+}
+.multiTriggerDisabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+.multiTriggerDisabled:hover {
+  background: var(--dv-control-bg, #334155);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  padding: 2px 3px 2px 5px;
+  border: 1px solid var(--dv-selection-chip-border, #64748b);
+  border-radius: 4px;
+  background: var(--dv-selection-chip-bg, rgb(59 130 246 / 18%));
+  color: var(--dv-selection-chip-text, #bfdbfe);
+  font-size: 10px;
+  line-height: 1.2;
+}
+.chipRemove {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: currentColor;
+  font: inherit;
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+}
+.chipRemove:hover {
+  background: color-mix(in srgb, currentColor 16%, transparent);
+}
+.chipRemove:focus-visible {
+  outline: 2px solid var(--dv-focus);
+  outline-offset: 1px;
+}
+.multiToggle {
+  flex: 0 0 auto;
+  margin-inline-start: auto;
+}
+.multiToggle:focus-visible {
+  outline: none;
+}
+.chevron {
+  margin-inline-start: auto;
+  color: var(--dv-muted, #94a3b8);
+}
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+  max-height: min(60dvh, 360px);
+  overflow: hidden;
+  outline: none;
+}
+.searchRow {
+  flex: 0 0 auto;
+  background: var(--dv-surface, #1e293b);
+  outline: none;
+}
+.listbox {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-height: 0;
+  max-height: min(52dvh, var(--dv-select-list-height, 300px));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  outline: none;
+}
+.listbox:focus-visible {
+  outline: 2px solid var(--dv-focus, #93c5fd);
+  outline-offset: -2px;
+  border-radius: 5px;
+}
+.option {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 32px;
+  padding: 6px 8px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+}
+.optionContent {
+  display: flex;
+  flex-direction: row !important;
+  align-items: center;
+  gap: 6px !important;
+  min-width: 0;
+}
+.optionText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.optionLabel {
+  font-weight: 400;
+  font-style: normal;
+  overflow-wrap: anywhere;
+}
+.typography-bold {
+  font-weight: 700;
+}
+.typography-italic {
+  font-style: italic;
+}
+.option small {
+  color: var(--dv-muted, #94a3b8);
+  font-size: 10px;
+}
+.option:hover,
+.active {
+  background: var(--dv-hover, #334155);
+  border-color: var(--dv-primary, #3b82f6);
+}
+.selected {
+  background: var(
+    --dv-selection-option-selected-bg,
+    color-mix(in srgb, var(--dv-primary) 22%, var(--dv-surface))
+  );
+  border-color: var(--dv-selection-option-selected-border, var(--dv-primary));
+  color: var(--dv-text);
+}
+.selected.active,
+.selected:hover {
+  background: var(
+    --dv-selection-option-selected-hover,
+    color-mix(in srgb, var(--dv-primary) 30%, var(--dv-surface))
+  );
+}
+.disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+.check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  color: transparent;
+  font-size: 12px;
+  font-weight: 800;
+}
+.checkSelected {
+  border-color: var(--dv-selection-check-border, var(--dv-primary));
+  background: var(--dv-selection-check-bg, var(--dv-primary));
+  color: var(--dv-selection-check-text, #fff);
+  transform: scale(1);
+}
+.colorDot {
+  display: inline-block !important;
+  flex: 0 0 auto;
+  width: 9px;
+  height: 9px;
+  border: 1px solid color-mix(in srgb, currentColor 28%, transparent);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px color-mix(in srgb, currentColor 8%, transparent);
+}
+.empty {
+  padding: 12px 8px;
+  color: var(--dv-muted, #94a3b8);
+  font-size: 11px;
+}
+.selectionSummary {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (forced-colors: active) {
+  .selected {
+    outline: 1px solid Highlight;
+  }
+  .checkSelected {
+    color: HighlightText;
+    background: Highlight;
+    forced-color-adjust: none;
+  }
+}

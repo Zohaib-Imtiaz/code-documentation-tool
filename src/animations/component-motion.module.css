@@ -1,0 +1,587 @@
+/* ActivityLog motion; appearance and layout remain in its component module. */
+
+.ActivityLog_root:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    border-color var(--dv-motion-base) var(--dv-ease),
+    box-shadow var(--dv-motion-base) var(--dv-ease);
+}
+
+/* Avatar motion; appearance and layout remain in its component module. */
+
+.Avatar_avatar:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    transform var(--dv-motion-base, 180ms) var(--dv-ease, ease),
+    box-shadow var(--dv-motion-base, 180ms) var(--dv-ease, ease);
+}
+
+.Avatar_avatar:hover:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transform: translateY(-1px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .Avatar_avatar:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transition: none;
+  }
+  .Avatar_avatar:hover:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transform: none;
+  }
+}
+
+/* Badge motion; appearance and layout remain in its component module. */
+
+.Badge_badge:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    transform var(--dv-motion-fast, 120ms) var(--dv-ease, ease),
+    background-color var(--dv-motion-fast, 120ms) var(--dv-ease, ease),
+    border-color var(--dv-motion-fast, 120ms) var(--dv-ease, ease);
+}
+
+.Badge_badge:hover:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transform: translateY(-1px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .Badge_badge:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transition: none;
+  }
+  .Badge_badge:hover:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transform: none;
+  }
+}
+
+/* Breadcrumb motion; appearance and layout remain in its component module. */
+
+.Breadcrumb_nav button:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition: color var(--dv-motion-fast, 120ms) var(--dv-ease, ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .Breadcrumb_nav button:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transition: none;
+  }
+}
+
+/* Button motion; appearance and layout remain in its component module. */
+
+.Button_button:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    color var(--dv-motion-fast) var(--dv-ease),
+    opacity var(--dv-motion-fast) var(--dv-ease);
+}
+
+.Button_spinner:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  animation: spin 700ms linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .Button_button:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transition: none;
+  }
+  .Button_spinner:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    animation-duration: 1.4s;
+  }
+}
+
+/* Card motion; appearance and layout remain in its component module. */
+
+.Card_card:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    border-color var(--dv-motion-base, 180ms) var(--dv-ease, ease),
+    box-shadow var(--dv-motion-base, 180ms) var(--dv-ease, ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .Card_card:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transition: none;
+  }
+}
+
+/* Checkbox motion; appearance and layout remain in its component module. */
+
+.Checkbox_label:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition: color var(--dv-motion-fast, 120ms) var(--dv-ease, ease);
+}
+
+.Checkbox_label input:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    transform var(--dv-motion-fast, 120ms) var(--dv-ease, ease),
+    filter var(--dv-motion-fast, 120ms) var(--dv-ease, ease);
+}
+
+/* ColorInput motion; appearance and layout remain in its component module. */
+
+.ColorInput_input:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    transform var(--dv-motion-fast, 120ms) var(--dv-ease, ease),
+    border-color var(--dv-motion-fast, 120ms) var(--dv-ease, ease),
+    box-shadow var(--dv-motion-fast, 120ms) var(--dv-ease, ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ColorInput_input:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transition: none;
+  }
+}
+
+/* Dialog motion; appearance and layout remain in its component module. */
+
+.Dialog_dialog:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *))::backdrop {
+  animation: dv-backdrop-in var(--dv-motion-base, 180ms) var(--dv-ease-out, ease-out);
+}
+
+.Dialog_surface:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  animation: dv-dialog-in var(--dv-motion-slow, 260ms) var(--dv-ease-out, ease-out);
+}
+
+@keyframes dv-dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes dv-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .Dialog_dialog:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *))::backdrop,
+  .Dialog_surface:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    animation: none;
+  }
+}
+
+/* EmptyState motion; appearance and layout remain in its component module. */
+
+.EmptyState_empty:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    background-color var(--dv-motion-base, 180ms) var(--dv-ease, ease),
+    border-color var(--dv-motion-base, 180ms) var(--dv-ease, ease),
+    transform var(--dv-motion-base, 180ms) var(--dv-ease, ease);
+}
+
+.EmptyState_empty:hover:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transform: translateY(-1px);
+}
+
+.EmptyState_icon:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  animation: dv-empty-float 2.4s ease-in-out infinite;
+}
+
+@keyframes dv-empty-float {
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .EmptyState_empty:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)),
+  .EmptyState_icon:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    animation: none;
+    transition: none;
+  }
+  .EmptyState_empty:hover:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transform: none;
+  }
+}
+
+/* ExpandableCard motion; appearance and layout remain in its component module. */
+
+@media (prefers-reduced-motion: reduce) {
+  .ExpandableCard_details:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    animation: none;
+  }
+}
+
+/* Field motion; appearance and layout remain in its component module. */
+
+.Field_field:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition: color var(--dv-motion-fast, 120ms) var(--dv-ease, ease);
+}
+
+.Field_label:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition: color var(--dv-motion-fast, 120ms) var(--dv-ease, ease);
+}
+
+/* FileInput motion; appearance and layout remain in its component module. */
+
+.FileInput_name:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    color var(--dv-motion-fast, 120ms) var(--dv-ease, ease),
+    opacity var(--dv-motion-fast, 120ms) var(--dv-ease, ease);
+}
+
+/* Icon motion; appearance and layout remain in its component module. */
+
+.Icon_icon:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    transform var(--dv-motion-fast, 120ms) var(--dv-ease, ease),
+    opacity var(--dv-motion-fast, 120ms) var(--dv-ease, ease);
+}
+
+/* Input motion; appearance and layout remain in its component module. */
+
+.Input_input:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    background-color var(--dv-motion-fast, 120ms) var(--dv-ease, ease),
+    border-color var(--dv-motion-fast, 120ms) var(--dv-ease, ease),
+    box-shadow var(--dv-motion-fast, 120ms) var(--dv-ease, ease);
+}
+
+.Input_prefix:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition: color var(--dv-motion-fast, 120ms) var(--dv-ease, ease);
+}
+
+/* MenuButton motion; appearance and layout remain in its component module. */
+
+.MenuButton_item:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    transform var(--dv-motion-fast, 120ms) var(--dv-ease, ease),
+    background-color var(--dv-motion-fast, 120ms) var(--dv-ease, ease),
+    border-color var(--dv-motion-fast, 120ms) var(--dv-ease, ease),
+    color var(--dv-motion-fast, 120ms) var(--dv-ease, ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .MenuButton_item:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transition: none;
+  }
+}
+
+/* Modal motion; appearance and layout remain in its component module. */
+
+.Modal_modal:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition: width var(--dv-motion-base, 180ms) var(--dv-ease, ease);
+}
+
+/* Popover motion; appearance and layout remain in its component module. */
+
+@media (prefers-reduced-motion: reduce) {
+  .Popover_content:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    animation: none;
+  }
+}
+
+/* Preview motion; appearance and layout remain in its component module. */
+
+.Preview_preview:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    background-color var(--dv-motion-base, 180ms) var(--dv-ease, ease),
+    border-color var(--dv-motion-base, 180ms) var(--dv-ease, ease),
+    color var(--dv-motion-base, 180ms) var(--dv-ease, ease);
+}
+
+/* Progress motion; appearance and layout remain in its component module. */
+
+.Progress_bar:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition: width 150ms ease;
+}
+
+.Progress_indeterminate:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  animation: progress 1.1s ease-in-out infinite;
+}
+
+@keyframes progress {
+  from {
+    transform: translateX(-110%);
+  }
+  to {
+    transform: translateX(260%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .Progress_bar:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transition: none;
+  }
+  .Progress_indeterminate:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    animation: none;
+  }
+}
+
+/* ResizablePane motion; appearance and layout remain in its component module. */
+
+.ResizablePane_handle:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *))::after {
+  transition:
+    background-color var(--dv-motion-fast) var(--dv-ease),
+    box-shadow var(--dv-motion-fast) var(--dv-ease);
+}
+
+/* Select motion; appearance and layout remain in its component module. */
+
+.Select_multiTrigger:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    background-color var(--dv-motion-fast, 140ms) var(--dv-ease, ease),
+    border-color var(--dv-motion-fast, 140ms) var(--dv-ease, ease),
+    box-shadow var(--dv-motion-fast, 140ms) var(--dv-ease, ease);
+}
+
+.Select_chip:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    background-color var(--dv-motion-fast, 140ms) var(--dv-ease, ease),
+    border-color var(--dv-motion-fast, 140ms) var(--dv-ease, ease),
+    transform var(--dv-motion-fast, 140ms) var(--dv-ease, ease);
+  animation: dv-select-chip-in var(--dv-motion-base, 180ms) var(--dv-ease-out, ease-out);
+}
+
+.Select_chipRemove:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    background-color var(--dv-motion-fast) var(--dv-ease),
+    transform var(--dv-motion-fast) var(--dv-ease);
+}
+
+.Select_chipRemove:active:not(:disabled):not(
+    :where([data-dv-animation="none"], [data-dv-animation="none"] *)
+  )
+  > svg {
+  transform: scale(var(--dv-press-scale));
+}
+
+.Select_option:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    background-color var(--dv-motion-fast, 140ms) var(--dv-ease, ease),
+    border-color var(--dv-motion-fast, 140ms) var(--dv-ease, ease),
+    color var(--dv-motion-fast, 140ms) var(--dv-ease, ease),
+    transform var(--dv-motion-fast, 140ms) var(--dv-ease, ease);
+}
+
+.Select_check:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    background-color var(--dv-motion-fast, 140ms) var(--dv-ease, ease),
+    border-color var(--dv-motion-fast, 140ms) var(--dv-ease, ease),
+    color var(--dv-motion-fast, 140ms) var(--dv-ease, ease),
+    transform var(--dv-motion-fast, 140ms) var(--dv-ease, ease);
+}
+
+@keyframes dv-select-chip-in {
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .Select_multiTrigger:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)),
+  .Select_chip:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)),
+  .Select_chipRemove:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)),
+  .Select_option:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)),
+  .Select_check:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transition: none;
+    animation: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .Select_chipRemove:active:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *))
+    > svg {
+    transform: none;
+  }
+}
+
+/* SidePane motion; appearance and layout remain in its component module. */
+
+.SidePane_pane:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    background-color var(--dv-motion-base, 180ms) var(--dv-ease, ease),
+    border-color var(--dv-motion-base, 180ms) var(--dv-ease, ease),
+    box-shadow var(--dv-motion-base, 180ms) var(--dv-ease, ease);
+}
+
+.SidePane_overlay:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  animation: dv-pane-in var(--dv-motion-slow, 260ms) var(--dv-ease-out, ease-out);
+}
+
+@keyframes dv-pane-in {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .SidePane_overlay:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    animation: none;
+  }
+}
+
+/* Statistic motion; appearance and layout remain in its component module. */
+
+.Statistic_statistic:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    border-color var(--dv-motion-fast) var(--dv-ease),
+    transform var(--dv-motion-fast) var(--dv-ease);
+}
+
+.Statistic_statistic:hover:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transform: translateY(-1px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .Statistic_statistic:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transition: none;
+  }
+  .Statistic_statistic:hover:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transform: none;
+  }
+}
+
+/* StatusMessage motion; appearance and layout remain in its component module. */
+
+.StatusMessage_message:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    background-color var(--dv-motion-base, 180ms) var(--dv-ease, ease),
+    border-color var(--dv-motion-base, 180ms) var(--dv-ease, ease),
+    transform var(--dv-motion-base, 180ms) var(--dv-ease, ease);
+  animation: dv-status-in var(--dv-motion-base, 180ms) var(--dv-ease-out, ease-out);
+}
+
+.StatusMessage_message:hover:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transform: translateX(2px);
+}
+
+@keyframes dv-status-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .StatusMessage_message:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    animation: none;
+    transition: none;
+  }
+  .StatusMessage_message:hover:not(
+      :where([data-dv-animation="none"], [data-dv-animation="none"] *)
+    ) {
+    transform: none;
+  }
+}
+
+/* TextArea motion; appearance and layout remain in its component module. */
+
+.TextArea_textarea:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    background-color var(--dv-motion-fast, 120ms) var(--dv-ease, ease),
+    border-color var(--dv-motion-fast, 120ms) var(--dv-ease, ease),
+    box-shadow var(--dv-motion-fast, 120ms) var(--dv-ease, ease);
+}
+
+/* Tree motion; appearance and layout remain in its component module. */
+
+.Tree_tree:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    background-color var(--dv-motion-base, 180ms) var(--dv-ease, ease),
+    border-color var(--dv-motion-base, 180ms) var(--dv-ease, ease),
+    box-shadow var(--dv-motion-base, 180ms) var(--dv-ease, ease);
+}
+
+/* TreeItem motion; appearance and layout remain in its component module. */
+
+.TreeItem_item:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    background-color var(--dv-motion-fast) var(--dv-ease),
+    color var(--dv-motion-fast) var(--dv-ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .TreeItem_item:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+    transition: none;
+  }
+}
+
+/* Surface variants never affect the semantics or positioning of their owners. */
+
+.Dialog_dialog[data-dv-animation="fade"]::backdrop {
+  animation: dv-backdrop-in var(--dv-motion-base) var(--dv-ease-out);
+}
+
+.Dialog_dialog[data-dv-animation="fade"] .Dialog_surface {
+  animation: dv-backdrop-in var(--dv-motion-base) var(--dv-ease-out);
+}
+
+.SidePane_overlay[data-dv-animation="fade"] {
+  animation: dv-backdrop-in var(--dv-motion-base) var(--dv-ease-out);
+}
+
+.Progress_root[data-dv-animation="none"] .Progress_indeterminate {
+  width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .Progress_indeterminate {
+    width: 100%;
+  }
+}
+
+/* Entry effects are requested through shared component props, including feature compositions. */
+
+.Card_card[data-dv-animation="fade"] {
+  animation: dv-backdrop-in var(--dv-motion-base) var(--dv-ease-out);
+}
+
+.Card_card[data-dv-animation="slide"] {
+  animation: dv-status-in var(--dv-motion-base) var(--dv-ease-out);
+}
+
+/* The native Button hit area never scales; only its visual surface owns press playback. */
+.Button_surface:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)),
+.Card_pressContent:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)),
+.Breadcrumb_pressContent:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)),
+.MenuButton_pressContent:not(:where([data-dv-animation="none"], [data-dv-animation="none"] *)) {
+  transition:
+    scale var(--dv-press-exit) var(--dv-ease),
+    background-color var(--dv-motion-fast) var(--dv-ease),
+    border-color var(--dv-motion-fast) var(--dv-ease),
+    color var(--dv-motion-fast) var(--dv-ease),
+    box-shadow var(--dv-motion-fast) var(--dv-ease);
+}
+[data-press-feedback="true"]:is(:active, [data-key-pressed="true"]):not(:disabled):not(
+    [aria-disabled="true"]
+  ):not(
+    :has(
+      button:active,
+      a[href]:active,
+      input:active,
+      select:active,
+      textarea:active,
+      [role="button"]:active
+    )
+  ):not(:where([data-dv-animation="none"], [data-dv-animation="none"] *))
+  > [data-press-surface] {
+  scale: var(--dv-press-scale);
+  transition-duration: var(--dv-press-enter);
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-press-surface] {
+    transition: none !important;
+    scale: none !important;
+  }
+}

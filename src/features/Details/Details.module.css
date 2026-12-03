@@ -1,0 +1,186 @@
+.pane {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  min-height: 0;
+  padding: 16px;
+  overflow-y: auto;
+  background: var(--dv-surface);
+  color: var(--dv-text);
+}
+.card {
+  flex: 0 0 auto;
+}
+.header,
+.contentsHeader,
+.pathRow,
+.directoryTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.header {
+  margin-bottom: 12px;
+}
+.titleGroup {
+  display: flex;
+  flex: 1 1 320px;
+  align-items: center;
+  gap: 9px;
+  min-width: min(100%, 220px);
+  max-width: 560px;
+}
+.titleGroup > * {
+  width: 100%;
+}
+.titleGroup h2 {
+  overflow: hidden;
+  margin: 0;
+  font: 700 16px/1.3 var(--dv-font-mono);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.headerActions,
+.pathActions {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.pathRow {
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+.path {
+  min-width: 0;
+  color: var(--dv-muted);
+  font: 11px/1.5 var(--dv-font-mono);
+  word-break: break-all;
+}
+.pathActions {
+  flex: 0 0 auto;
+}
+.fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+.metadataField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--dv-muted);
+  font-size: 11px;
+}
+.badgeRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.sectionLabel {
+  color: var(--dv-field-label, var(--dv-text));
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.destructiveActions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--dv-border);
+}
+.previewGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 14px;
+}
+.previewGroup h3,
+.contentsHeader h3 {
+  margin: 0;
+  font-size: 12px;
+}
+.contentsHeader {
+  margin-bottom: 10px;
+}
+.contentsPagination {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.contentsPagination > span {
+  margin-inline-end: auto;
+  color: var(--dv-muted);
+  font-size: 11px;
+}
+.directoryGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+.directoryCard {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 7px;
+  min-width: 0;
+}
+.directoryTitle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  overflow: hidden;
+  font: 600 12px/1.3 var(--dv-font-mono);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.directoryTop > :last-child {
+  flex: 0 0 auto;
+  margin-inline-start: auto;
+}
+.directoryDescription {
+  color: var(--dv-muted);
+  font-size: 11px;
+  line-height: 1.35;
+}
+.empty {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  min-height: 260px;
+}
+
+@media (max-width: 700px) {
+  .pane {
+    flex: 0 0 auto;
+    overflow-y: visible;
+  }
+  .header,
+  .pathRow {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .titleGroup {
+    flex-basis: auto;
+    align-items: stretch;
+    flex-direction: column;
+    min-width: 0;
+    max-width: none;
+  }
+  .headerActions,
+  .pathActions {
+    justify-content: flex-start;
+  }
+}

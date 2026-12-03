@@ -1,0 +1,71 @@
+:global(#root) {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+}
+.navigation {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 7px 20px;
+  border-bottom: 1px solid var(--dv-border);
+  background: var(--dv-surface);
+  color: var(--dv-text);
+  font-size: 11px;
+}
+.breadcrumb {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.focusIndicator {
+  flex: 0 1 auto;
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.workspace {
+  position: relative;
+  display: flex;
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: hidden;
+}
+.treePaneRoot {
+  border-right: 1px solid var(--dv-border);
+  background: var(--dv-bg);
+}
+.treePane {
+  padding: 12px;
+  overflow-y: auto;
+  background: var(--dv-bg);
+  color: var(--dv-text);
+}
+@media (max-width: 900px) {
+  .navigation {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .breadcrumb {
+    flex-basis: 100%;
+  }
+}
+@media (max-width: 700px) {
+  .workspace {
+    flex-direction: column;
+    overflow-y: auto;
+  }
+  .treePaneRoot {
+    min-height: 260px;
+    max-height: 42vh;
+    border-right: 0;
+    border-bottom: 1px solid var(--dv-border);
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "directory-visualizer",
+  "version": "4.0.0-react",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run typecheck && npm run check:compiler && vite build && npm run check:bundle",
+    "preview": "vite preview",
+    "test": "node --test",
+    "typecheck": "node scripts/verify-react-toolchain.mjs && tsc --noEmit && tsc --noEmit --project tsconfig.workers.json && tsc --noEmit --project tsconfig.tests.json",
+    "lint": "oxlint src scripts tests vite.config.ts playwright.config.ts playwright.local.config.ts playwright.walkthrough.config.ts",
+    "check:architecture": "node scripts/verify-architecture.mjs",
+    "check:docs": "node scripts/verify-documentation.mjs",
+    "check:compiler": "node scripts/verify-react-compiler.mjs",
+    "check:bundle": "node scripts/verify-bundle.mjs",
+    "check": "npm run format:check && npm run check:architecture && npm run check:docs && npm run lint && npm test && npm run build",
+    "test:e2e:install": "playwright install chromium",
+    "test:e2e": "playwright test --project=chromium",
+    "verify": "npm run check && npm run test:e2e",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test:e2e:headed": "playwright test --config=playwright.local.config.ts",
+    "test:e2e:walkthrough": "playwright test --config=playwright.walkthrough.config.ts"
+  },
+  "devDependencies": {
+    "@babel/core": "7.29.7",
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "@vitejs/plugin-react": "^5.0.4",
+    "babel-plugin-react-compiler": "1.0.0",
+    "oxlint": "1.86.0",
+    "prettier": "3.9.10",
+    "typescript": "^5.9.2",
+    "vite": "^7.3.7"
+  },
+  "dependencies": {
+    "@mdi/js": "7.4.47",
+    "@tanstack/react-virtual": "^3.13.12",
+    "lucide-react": "1.50.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

@@ -1,0 +1,23 @@
+.heading,
+.meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.heading {
+  margin-bottom: 8px;
+}
+.meta,
+.message {
+  color: var(--dv-muted);
+  font-size: 11px;
+}
+.meta {
+  margin-top: 8px;
+}
+.message {
+  margin: 8px 0 0;
+  overflow-wrap: anywhere;
+}

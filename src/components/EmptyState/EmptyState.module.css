@@ -1,0 +1,41 @@
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 180px;
+  padding: 28px;
+  text-align: center;
+  border: 1px dashed var(--dv-border, #475569);
+  border-radius: var(--dv-radius-card, 8px);
+  background: var(--dv-surface-subtle, #0f172a);
+  color: var(--dv-text, #f8fafc);
+}
+.empty:hover {
+  border-color: var(--dv-primary);
+}
+.empty h2 {
+  font-size: 16px;
+  margin: 0;
+}
+.empty p {
+  max-width: 44rem;
+  margin: 0;
+  color: var(--dv-muted, #94a3b8);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.icon {
+  font-size: 22px;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.compact {
+  min-height: 140px;
+  padding: 18px 12px;
+}

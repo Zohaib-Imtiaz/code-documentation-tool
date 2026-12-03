@@ -1,0 +1,116 @@
+@import "./themes/dark-theme-variables.css";
+@import "./themes/light-theme-variables.css";
+@import "animations/motion-tokens.css";
+
+:root {
+  /* ═════════════════════════════════════ Global variables Starts here ══════════════════════════════════════════════════ */
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --dv-bg: var(--bg);
+  --dv-surface: var(--panel);
+  --dv-surface-raised: var(--surface-raised);
+  --dv-surface-subtle: var(--card-bg);
+  --dv-input: var(--input-bg);
+  --dv-border: var(--border);
+  --dv-text: var(--text);
+  --dv-text-strong: var(--text-strong);
+  --dv-muted: var(--muted);
+  --dv-primary: var(--primary);
+  --dv-primary-strong: var(--primary-hover);
+  --dv-primary-hover: var(--primary-hover);
+  --dv-primary-text: var(--primary-text);
+  --dv-hover: var(--hover-bg);
+  --dv-focus: var(--focus);
+  --dv-danger-strong: var(--danger);
+  --dv-warning: var(--warning);
+  --dv-success: var(--success);
+  --dv-control-bg: var(--dv-surface-raised);
+  --dv-control-fg: var(--dv-text);
+  --dv-control-hover: var(--control-hover);
+  --dv-radius-control: 6px;
+  --dv-radius-card: 8px;
+  --dv-radius-dialog: 10px;
+  --dv-font-mono: var(--font-mono);
+  /* ═════════════════════════════════════ Global variables Ends here ══════════════════════════════════════════════════ */
+
+  /* ═════════════════════════════════════ Button variables Starts here ══════════════════════════════════════════════════ */
+  --dv-button-primary-bg: var(--dv-primary-strong);
+  --dv-button-primary-hover: var(--dv-primary-hover);
+  --dv-button-secondary-border: var(--dv-primary);
+  --dv-button-danger-bg: var(--button-danger-bg);
+  --dv-button-warning-bg: var(--button-warning-bg);
+  --dv-button-success-bg: var(--button-success-bg);
+  /* ═════════════════════════════════════ Button variables Ends here ══════════════════════════════════════════════════ */
+
+  /* ═════════════════════════════════════ Field variables Starts here ══════════════════════════════════════════════════ */
+  --dv-field-label: var(--dv-text);
+  --dv-field-description: var(--dv-muted);
+  --dv-field-error: var(--field-error);
+  /* ═════════════════════════════════════ Field variables Ends here ══════════════════════════════════════════════════ */
+
+  /* ═════════════════════════════════════ Overlay variables Starts here ══════════════════════════════════════════════════ */
+  --dv-overlay-backdrop: var(--overlay-backdrop);
+  --dv-overlay-shadow: 0 12px 32px rgb(0 0 0 / 34%);
+  --dv-overlay-z-index: 30;
+  --dv-dropdown-min-width: 220px;
+  --dv-modal-width: 560px;
+  /* ═════════════════════════════════════ Overlay variables Ends here ══════════════════════════════════════════════════ */
+
+  /* ═════════════════════════════════════ Selection variables Starts here ══════════════════════════════════════════════════ */
+  --dv-selection-chip-bg: var(--selection-chip-bg);
+  --dv-selection-chip-border: var(--selection-chip-border);
+  --dv-selection-chip-text: var(--dv-primary-text);
+  --dv-selection-option-selected-bg: var(--selection-option-selected-bg);
+  --dv-selection-option-selected-hover: var(--selection-option-selected-hover);
+  --dv-selection-option-selected-border: var(--selection-option-selected-border);
+  --dv-selection-check-bg: var(--selection-check-bg);
+  --dv-selection-check-border: var(--selection-check-border);
+  --dv-selection-check-text: var(--selection-check-text);
+  /* ═════════════════════════════════════ Selection variables Ends here ══════════════════════════════════════════════════ */
+
+  /* ═════════════════════════════════════ Tree variables Starts here ══════════════════════════════════════════════════ */
+  --dv-tree-selected-bg: var(--dv-hover);
+  --dv-tree-selected-text: var(--tree-selected-text);
+  --dv-tree-meta-bg: var(--tree-meta-bg);
+  /* ═════════════════════════════════════ Tree variables Ends here ══════════════════════════════════════════════════ */
+
+  /* ═════════════════════════════════════ Activity Log variables Starts here ══════════════════════════════════════════════ */
+  --dv-activity-log-bg: var(--activity-log-bg);
+  --dv-activity-log-border: var(--activity-log-border);
+  --dv-activity-log-text: var(--activity-log-text);
+  --dv-activity-log-accent: var(--activity-log-accent);
+  --dv-activity-log-user: var(--activity-log-user);
+  --dv-activity-log-separator: var(--activity-log-separator);
+  --dv-activity-log-muted: var(--activity-log-muted);
+  /* ═════════════════════════════════════ Activity Log variables Ends here ════════════════════════════════════════════════ */
+  /* ═════════════════════════════════════ Semantic color variables Starts here ═══════════════════════════════════════ */
+  --dv-comparison-added: var(--comparison-added);
+  --dv-comparison-removed: var(--comparison-removed);
+  --dv-comparison-moved: var(--comparison-moved);
+  --dv-comparison-documentation: var(--comparison-documentation);
+  --dv-comparison-layer: var(--comparison-layer);
+  --dv-comparison-tags: var(--comparison-tags);
+  --dv-comparison-type: var(--comparison-type);
+  --dv-button-danger-hover: var(--button-danger-hover);
+  --dv-button-success-hover: var(--button-success-hover);
+  --dv-button-warning-hover: var(--button-warning-hover);
+  --dv-button-warning-text: var(--button-warning-text);
+  --dv-button-on-solid: var(--button-on-solid);
+  --dv-badge-primary-bg: var(--badge-primary-bg);
+  --dv-badge-success-bg: var(--badge-success-bg);
+  --dv-badge-warning-bg: var(--badge-warning-bg);
+  --dv-badge-danger-bg: var(--badge-danger-bg);
+  --dv-badge-dark-text: var(--badge-dark-text);
+  --dv-icon-folder: var(--icon-folder);
+  --dv-icon-ts: var(--icon-ts);
+  --dv-icon-js: var(--icon-js);
+  --dv-icon-react: var(--icon-react);
+  --dv-icon-html: var(--icon-html);
+  --dv-icon-css: var(--icon-css);
+  --dv-icon-py: var(--icon-py);
+  --dv-icon-code: var(--icon-code);
+  --dv-icon-config: var(--icon-config);
+  --dv-icon-image: var(--icon-image);
+  --dv-icon-document: var(--icon-document);
+  /* ═════════════════════════════════════ Semantic color variables Ends here ═════════════════════════════════════════ */
+}

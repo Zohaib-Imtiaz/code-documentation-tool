@@ -1,0 +1,3 @@
+.modal {
+  width: min(var(--dv-modal-width, 560px), calc(100vw - 24px));
+}

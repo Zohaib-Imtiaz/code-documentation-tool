@@ -1,0 +1,53 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.label {
+  width: fit-content;
+  max-width: 100%;
+  color: var(--dv-field-label, var(--dv-text, #f8fafc));
+  font-size: 12px;
+  font-weight: 600;
+}
+.field:focus-within .label {
+  color: var(--dv-primary-text);
+}
+.required {
+  color: var(--dv-field-error, #fca5a5);
+}
+.description {
+  color: var(--dv-field-description, var(--dv-muted, #94a3b8));
+  font-size: 11px;
+  line-height: 1.4;
+}
+.error {
+  color: var(--dv-field-error, #fca5a5);
+  font-size: 11px;
+  line-height: 1.4;
+}
+.group {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.group > .label {
+  padding: 0;
+}
+.compact {
+  gap: 4px;
+}
+.compact .label {
+  color: var(--dv-muted);
+  font-size: 11px;
+}
+.caption {
+  gap: 4px;
+}
+.caption .label {
+  color: var(--dv-muted);
+  font-size: 9px;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+}

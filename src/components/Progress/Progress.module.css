@@ -1,0 +1,43 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  color: var(--dv-text, #f8fafc);
+  font-size: 11px;
+}
+.meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--dv-muted, #94a3b8);
+}
+.label {
+  flex: 1;
+  min-width: 0;
+}
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.percentage {
+  flex: 0 0 4ch;
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+.track {
+  height: 8px;
+  overflow: hidden;
+  border: 1px solid var(--dv-border, #475569);
+  border-radius: 999px;
+  background: var(--dv-input, #1e293b);
+}
+.bar {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--dv-primary, #3b82f6);
+}
+.indeterminate {
+  width: 40%;
+}

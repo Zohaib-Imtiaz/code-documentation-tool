@@ -1,0 +1,27 @@
+.message {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  border: 1px solid var(--dv-border, #475569);
+  border-radius: var(--dv-radius-card, 8px);
+  padding: 10px 12px;
+  color: var(--dv-text, #f8fafc);
+  background: var(--dv-surface, #1e293b);
+  font-size: 12px;
+  line-height: 1.4;
+}
+.message strong {
+  font-size: 11px;
+}
+.info {
+  border-left: 3px solid var(--dv-primary);
+}
+.success {
+  border-left: 3px solid var(--dv-success);
+}
+.warning {
+  border-left: 3px solid var(--dv-warning);
+}
+.error {
+  border-left: 3px solid var(--dv-danger-strong);
+}

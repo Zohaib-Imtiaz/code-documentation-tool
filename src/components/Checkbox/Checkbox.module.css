@@ -1,0 +1,24 @@
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 24px;
+  color: var(--dv-text, #f8fafc);
+  font-size: 12px;
+  cursor: pointer;
+}
+.label:hover {
+  color: var(--dv-primary-text);
+}
+.label input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--dv-primary, #3b82f6);
+}
+.label input:focus-visible {
+  outline: 2px solid var(--dv-focus, #93c5fd);
+  outline-offset: 2px;
+}
+.label input:disabled + span {
+  opacity: 0.6;
+}

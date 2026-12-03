@@ -1,0 +1,20 @@
+{
+  "en": {
+    "label": "Page loading",
+    "application": "application",
+    "features": "feature playground",
+    "components": "component playground",
+    "failure": "The application could not be downloaded.",
+    "reload": "Reload to retry.",
+    "message": "Loading {scope}…"
+  },
+  "ur": {
+    "label": "صفحہ لوڈ ہو رہا ہے",
+    "application": "ایپلیکیشن",
+    "features": "فیچر پلے گراؤنڈ",
+    "components": "کمپوننٹ پلے گراؤنڈ",
+    "failure": "ایپلیکیشن ڈاؤن لوڈ نہیں ہو سکی۔",
+    "reload": "دوبارہ کوشش کے لیے صفحہ لوڈ کریں۔",
+    "message": "{scope} لوڈ ہو رہا ہے…"
+  }
+}

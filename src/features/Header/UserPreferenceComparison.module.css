@@ -1,0 +1,46 @@
+.comparison {
+  display: grid;
+  gap: 12px;
+}
+.tableViewport {
+  overflow-x: auto;
+}
+.tableViewport:focus-visible {
+  outline: 2px solid var(--dv-focus);
+  outline-offset: -2px;
+  border-radius: var(--dv-radius-control);
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 12px;
+  text-align: start;
+}
+.table caption {
+  margin-bottom: 10px;
+  text-align: start;
+  color: var(--dv-muted);
+}
+.table th,
+.table td {
+  padding: 8px;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.table th {
+  font-weight: 600;
+  text-align: start;
+}
+.table thead {
+  color: var(--dv-muted);
+}
+.table tbody tr + tr {
+  border-top: 1px solid var(--dv-border);
+}
+.applied {
+  display: flex;
+  align-items: start;
+  flex-wrap: wrap;
+  gap: 6px;
+}

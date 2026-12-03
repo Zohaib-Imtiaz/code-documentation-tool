@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "tests/e2e/**/*.ts",
+    "tests/contracts/**/*.tsx",
+    "tests/helpers/**/*.ts",
+    "tests/helpers/**/*.tsx",
+    "tests/walkthrough/**/*.ts"
+  ],
+  "exclude": ["node_modules", "dist", "test-results", "playwright-report"]
+}

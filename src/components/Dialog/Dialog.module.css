@@ -1,0 +1,102 @@
+.dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  max-width: none;
+  max-height: min(84vh, 760px);
+  padding: 0;
+  border: 1px solid var(--dv-border, #475569);
+  border-radius: var(--dv-radius-dialog, 10px);
+  background: transparent;
+  color: var(--dv-text, #f8fafc);
+  overflow: visible;
+}
+.size-default {
+  width: min(560px, calc(100vw - 24px));
+}
+.size-medium {
+  width: min(680px, calc(100vw - 24px));
+}
+.size-large {
+  width: min(780px, calc(100vw - 24px));
+}
+.size-wide {
+  width: min(980px, calc(100vw - 24px));
+}
+.size-full {
+  width: min(1080px, calc(100vw - 32px));
+}
+.height-tall {
+  height: min(700px, calc(100vh - 24px));
+  max-height: calc(100vh - 24px);
+}
+.height-viewport {
+  height: min(88vh, 820px);
+  max-height: calc(100vh - 24px);
+}
+.dialog::backdrop {
+  background: var(--dv-overlay-backdrop, rgb(2 6 23 / 70%));
+}
+.surface {
+  display: flex;
+  flex-direction: column;
+  max-height: min(84vh, 760px);
+  overflow: hidden;
+  border-radius: var(--dv-radius-dialog, 10px);
+  background: var(--dv-surface, #1e293b);
+  box-shadow: var(--dv-overlay-shadow, 0 12px 32px rgb(0 0 0 / 34%));
+}
+.height-tall .surface,
+.height-viewport .surface {
+  height: 100%;
+  max-height: none;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 18px 12px;
+  border-bottom: 1px solid var(--dv-border, #475569);
+}
+.header h2 {
+  margin: 0;
+  font-size: 16px;
+}
+.header p {
+  margin: 5px 0 0;
+  color: var(--dv-muted, #94a3b8);
+  font-size: 11px;
+  line-height: 1.4;
+}
+.body {
+  overflow: auto;
+  padding: 16px 18px 18px;
+}
+.dialog:not([open]) {
+  display: none;
+}
+@media (max-width: 780px) {
+  .size-full {
+    width: min(680px, calc(100vw - 20px));
+  }
+  .height-viewport {
+    height: calc(100vh - 20px);
+  }
+}
+@media (max-width: 560px) {
+  .height-tall,
+  .height-viewport {
+    height: calc(100vh - 16px);
+  }
+}
+
+.noPadding {
+  padding: 0;
+}
+.footer {
+  flex: 0 0 auto;
+  padding: 12px 18px;
+  border-top: 1px solid var(--dv-border);
+  background: var(--dv-surface);
+}

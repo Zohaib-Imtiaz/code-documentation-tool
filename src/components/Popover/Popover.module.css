@@ -1,0 +1,93 @@
+.root {
+  position: relative;
+  display: inline-flex;
+  min-width: 0;
+  max-width: 100%;
+}
+.content {
+  position: absolute;
+  z-index: var(--dv-overlay-z-index, 30);
+  min-width: var(--dv-dropdown-min-width, 220px);
+  max-width: min(92vw, 420px);
+  max-height: min(70vh, 480px);
+  overflow: auto;
+  padding: 8px;
+  border: 1px solid var(--dv-border, #475569);
+  border-radius: 8px;
+  background: var(--dv-surface, #1e293b);
+  color: var(--dv-text, #f8fafc);
+  box-shadow: var(--dv-overlay-shadow, 0 12px 32px rgb(0 0 0 / 34%));
+  transform-origin: top center;
+}
+.bottomLeft {
+  top: calc(100% + 6px);
+  left: 0;
+}
+.bottomCenter {
+  top: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+.bottomRight {
+  top: calc(100% + 6px);
+  right: 0;
+}
+.topLeft {
+  bottom: calc(100% + 6px);
+  left: 0;
+}
+.topCenter {
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+.topRight {
+  bottom: calc(100% + 6px);
+  right: 0;
+}
+.topLeft,
+.topCenter,
+.topRight {
+  transform-origin: bottom center;
+}
+.leftCenter {
+  right: calc(100% + 6px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+.rightCenter {
+  left: calc(100% + 6px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+.leftCenter,
+.rightCenter {
+  transform-origin: center;
+}
+.wide {
+  min-width: 250px;
+}
+.comfortable {
+  padding: 10px;
+}
+.visibleOverflow {
+  overflow: visible;
+}
+@media (max-width: 640px) {
+  .content {
+    max-width: calc(100vw - 24px);
+  }
+}
+
+.anchor-content {
+  width: max-content;
+  min-width: min(var(--dv-dropdown-min-width, 220px), 100%, calc(100vw - 24px));
+  max-width: 100%;
+  align-self: flex-start;
+}
+.anchor-fill {
+  display: flex;
+  width: 100%;
+  min-width: min(var(--dv-dropdown-min-width, 220px), 100%, calc(100vw - 24px));
+  align-self: stretch;
+}

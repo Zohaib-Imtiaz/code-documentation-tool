@@ -1,0 +1,18 @@
+/* Central animation variables; shared by light and dark palettes. */
+:root {
+  --dv-motion-fast: 120ms;
+  --dv-motion-base: 180ms;
+  --dv-motion-slow: 260ms;
+  --dv-ease: cubic-bezier(0.2, 0, 0, 1);
+  --dv-ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --dv-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --dv-reveal-enter: 220ms;
+  --dv-reveal-exit: 160ms;
+  --dv-disclosure-enter: 260ms;
+  --dv-disclosure-exit: 200ms;
+  --dv-pane-enter: 260ms;
+  --dv-pane-exit: 220ms;
+  --dv-press-scale: 0.9;
+  --dv-press-enter: 80ms;
+  --dv-press-exit: 140ms;
+}

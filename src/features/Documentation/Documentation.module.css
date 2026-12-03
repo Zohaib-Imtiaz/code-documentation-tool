@@ -1,0 +1,115 @@
+.scopeList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.cardHeader,
+.queueSummary > div,
+.queueItemTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.path,
+.queuePath {
+  overflow: hidden;
+  color: var(--dv-muted);
+  font: 10px/1.4 var(--dv-font-mono);
+  text-overflow: ellipsis;
+}
+.stats,
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 7px;
+  margin-top: 10px;
+}
+.statsGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 0;
+}
+.cardActions,
+.dialogActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 7px;
+  margin-top: 10px;
+}
+.dialogActions {
+  padding-top: 14px;
+  border-top: 1px solid var(--dv-border);
+}
+.muted {
+  margin: 6px 0 0;
+  color: var(--dv-muted);
+  font-size: 11px;
+}
+.statusCard {
+  margin-top: 12px;
+}
+.queuePane {
+}
+.queueBody {
+  display: flex;
+  min-height: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  overflow: hidden;
+}
+.queueSummary {
+  margin: 10px 12px 0;
+}
+.queueSummary p {
+  margin: 5px 0 0;
+  color: var(--dv-muted);
+  font: 10px/1.4 var(--dv-font-mono);
+  word-break: break-all;
+}
+.queueSearch {
+  width: calc(100% - 24px);
+  margin: 9px 12px 0;
+}
+.queueItems {
+  display: flex;
+  min-height: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  padding: 10px 12px 12px;
+}
+.queueItem {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 5px;
+}
+.queuePath {
+  color: var(--dv-text);
+  word-break: break-all;
+}
+.queueMeta {
+  color: var(--dv-muted);
+  font-size: 10px;
+}
+.issueList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+@media (max-width: 700px) {
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .dialogActions,
+  .cardActions {
+    flex-wrap: wrap;
+  }
+}

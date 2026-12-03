@@ -1,0 +1,45 @@
+.input {
+  --color-input-size: 32px;
+  width: var(--color-input-size);
+  height: var(--color-input-size);
+  padding: 0;
+  border: 0;
+  border-radius: var(--dv-radius-control, 6px);
+  background: transparent;
+  cursor: pointer;
+  appearance: none;
+  overflow: hidden;
+}
+.input::-webkit-color-swatch-wrapper {
+  padding: 0;
+  border-radius: inherit;
+}
+.input::-webkit-color-swatch {
+  border: 0;
+  border-radius: inherit;
+}
+.input::-moz-color-swatch {
+  border: 0;
+  border-radius: inherit;
+}
+.input:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+.input:focus-visible {
+  outline: 2px solid var(--dv-focus, #93c5fd);
+  outline-offset: 2px;
+}
+.block {
+  width: 100%;
+}
+.input:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.size-compact {
+  --color-input-size: 26px;
+}
+.size-comfortable {
+  --color-input-size: 40px;
+}

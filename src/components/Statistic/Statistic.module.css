@@ -1,0 +1,58 @@
+.statistic {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  overflow: hidden;
+  border: 1px solid var(--dv-border);
+  border-radius: var(--dv-radius-control);
+  background: var(--dv-surface);
+  color: var(--dv-text);
+  text-align: center;
+}
+.statistic::before {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: var(--dv-statistic-accent, transparent);
+  content: "";
+}
+.statistic:hover {
+  border-color: var(
+    --dv-statistic-accent,
+    color-mix(in srgb, var(--dv-primary) 50%, var(--dv-border))
+  );
+}
+.statistic strong {
+  font: 700 15px/1.1 var(--dv-font-mono);
+}
+.statistic span {
+  color: var(--dv-muted);
+  font-size: 9px;
+}
+.default {
+  padding: 9px 5px;
+}
+.compact {
+  padding: 7px 5px;
+}
+.neutral {
+  --dv-statistic-accent: var(--dv-border);
+}
+.primary {
+  --dv-statistic-accent: var(--dv-primary);
+}
+.success {
+  --dv-statistic-accent: var(--dv-success);
+}
+.warning {
+  --dv-statistic-accent: var(--dv-warning);
+}
+.danger {
+  --dv-statistic-accent: var(--dv-danger-strong);
+}
+.custom {
+  color: var(--dv-statistic-accent);
+}

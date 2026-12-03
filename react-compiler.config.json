@@ -1,0 +1,5 @@
+{
+  "target": "19",
+  "compilationMode": "annotation",
+  "panicThreshold": "all_errors"
+}

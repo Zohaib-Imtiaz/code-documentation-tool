@@ -1,0 +1,10 @@
+.root {
+  height: 100%;
+  position: relative;
+  width: 100%;
+}
+.empty {
+  padding: 40px 16px;
+  color: var(--dv-muted);
+  text-align: center;
+}

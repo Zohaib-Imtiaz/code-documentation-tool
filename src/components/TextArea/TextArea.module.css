@@ -1,0 +1,34 @@
+.textarea {
+  width: 100%;
+  min-height: 88px;
+  resize: vertical;
+  border: 1px solid var(--dv-border, #475569);
+  border-radius: var(--dv-radius-control, 6px);
+  background: var(--dv-input, #1e293b);
+  color: var(--dv-text, #f8fafc);
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 12px;
+  line-height: 1.45;
+}
+.textarea:focus-visible {
+  outline: 2px solid var(--dv-focus, #93c5fd);
+  outline-offset: 1px;
+  border-color: var(--dv-primary, #3b82f6);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--dv-focus) 16%, transparent);
+}
+.textarea:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+.textarea[aria-invalid="true"] {
+  border-color: #f87171;
+}
+.compact {
+  min-height: 66px;
+  font-size: 11px;
+}
+.comfortable {
+  min-height: 120px;
+  font-size: 13px;
+}

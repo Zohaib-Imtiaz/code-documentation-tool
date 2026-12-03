@@ -1,0 +1,28 @@
+/* Atomically recolor the full document; hover feedback resumes after the new palette has painted. */
+html[data-theme-changing] *,
+html[data-theme-changing] *::before,
+html[data-theme-changing] *::after {
+  transition: none !important;
+}
+/* Opt-out applies to component slots and composed children. Their hover/focus colors and semantics remain intact. */
+[data-dv-animation="none"],
+[data-dv-animation="none"] *,
+[data-dv-animation="none"]::before,
+[data-dv-animation="none"]::after {
+  transition: none !important;
+  animation: none !important;
+  scroll-behavior: auto !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+[data-reveal-open="false"] {
+  pointer-events: none;
+}
